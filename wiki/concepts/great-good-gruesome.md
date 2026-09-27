@@ -2,10 +2,10 @@
 type: concept
 status: draft
 created: 2026-06-14
-updated: 2026-06-24
-sources: [berkshire-2007-letter]
+updated: 2026-09-27
+sources: [berkshire-2007-letter, berkshire-2017-meeting, berkshire-2025-meeting]
 tags: [business-quality, capital-efficiency, investing, moat, valuation]
-related: [moat, sees-candies, flightsafety, economic-goodwill, capital-allocation, cigar-butts-vs-wonderful-businesses]
+related: [moat, sees-candies, flightsafety, economic-goodwill, capital-allocation, cigar-butts-vs-wonderful-businesses, apple, size-as-anchor-on-returns]
 ---
 
 # Great, Good, and Gruesome Businesses
@@ -51,9 +51,23 @@ The airline industry is the archetype. Enormous capital requirements — fleets,
 
 A great business requires not just a current competitive advantage but an *enduring* one: "A moat that must be continuously rebuilt will eventually be no moat at all." It must also be *institutional* — a business whose great results depend on a superstar manager does not have a great business. The brain surgeon's practice earns outsized returns while the surgeon is there; the Mayo Clinic's moat survives any individual. Institutional moats compound across leadership transitions; manager-dependent advantages walk out the door. See [moat](moat.md) for the full typology of structural moat forms and failure modes.
 
+## A tier is not permanent: the capital-light tech giants
+
+The tier describes a business's current capital needs, not a permanent label. The test has to be rerun as those needs change.
+
+In 2017 Buffett applied the "great" tier to the five largest U.S. companies: "you could run them with no equity capital at all. None." Carnegie had to build one steel mill to earn the money for the next; these companies did not ([berkshire-2017-meeting](../sources/berkshire-2017-meeting.md)). Berkshire, too big to buy them whole, took the "good" tier instead — railroads and utilities earning 11–12% on heavy capital.
+
+By 2025 those same companies were spending heavily on AI. Asked whether his view still held, Buffett kept the principle — "it's always better to make a lot of money without putting up anything than it is to make a lot of money by putting up a lot of money" — and declined to judge the spending: "Whether that world is the same in the future or not is something yet to be seen." He kept Apple apart as still needing almost no capital ([berkshire-2025-meeting](../sources/berkshire-2025-meeting.md)).
+
+The 2017 view is qualified, not reversed. The transferable point: **a great business can slide toward "good" when competing starts to require heavy reinvestment.** The warning sign is the capital line — capex running well above depreciation for years — not the revenue line. Whether the new spending earns a high return on each new dollar decides whether the business keeps its tier; it is too early to know.
+
+**Where capital must be held, hold great businesses with it.** A property-casualty insurer must keep capital "as a guarantee fund that you will keep your promises, but you can use it to buy other low capital-intensive businesses. You can buy Apple and have it support that business" ([berkshire-2025-meeting](../sources/berkshire-2025-meeting.md)). This is how Berkshire makes insurance capital that would otherwise sit idle earn "great"-tier returns. See [float](float.md).
+
 ## How it's discussed in sources
 
 - [berkshire-2007-letter](../sources/berkshire-2007-letter.md) — **introduced here**; full Great/Good/Gruesome taxonomy with savings-account analogy; See's and FlightSafety as paired archetypes; airlines as the cautionary case; endurance and manager-independence corollaries
+- [berkshire-2017-meeting](../sources/berkshire-2017-meeting.md) — the five largest U.S. companies need "no equity capital at all"; Berkshire, too large to buy them, accepts "good"-tier railroads and utilities
+- [berkshire-2025-meeting](../sources/berkshire-2025-meeting.md) — asked about AI capex, Buffett restates the capital-light ideal but calls big tech's future capital intensity "yet to be seen"; Apple still the exception; insurance capital can be held in capital-light stocks
 
 ## Related
 
@@ -63,3 +77,5 @@ A great business requires not just a current competitive advantage but an *endur
 - [economic-goodwill](economic-goodwill.md) — the accounting expression of a great business's earning power on minimal tangible capital
 - [capital-allocation](capital-allocation.md) — great businesses (low reinvestment requirements) free earnings for redeployment; the allocation imperative this creates
 - [cigar-butts-vs-wonderful-businesses](cigar-butts-vs-wonderful-businesses.md) — the foundational 1989 realization this taxonomy extends; time amplifies the underlying return of whatever business you own
+- [apple](../entities/apple.md) — the capital-light tech holding Buffett still separates from the AI spenders
+- [size-as-anchor-on-returns](size-as-anchor-on-returns.md) — why Berkshire settles for "good" businesses at scale

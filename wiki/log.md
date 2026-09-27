@@ -8,6 +8,43 @@ Prepend-only (after this section) chronological journal of wiki operations.
 
 Under each header, a short bulleted list of what changed: pages created, pages updated, decisions made, follow-ups noted.
 
+## [2026-09-27] ingest | berkshire-2025-meeting
+
+- Created `sources/berkshire-2025-meeting.md` (draft, meeting-transcript) from raw/berkshire-annual-meetings/2025.md (read in full). May 3, 2025; Buffett, Abel, Jain. Buffett's last meeting as CEO: he recommends Abel as CEO from year-end (⚑ board approved May 4, effective Jan 1, 2026). 34 digest entries (M1–M18 + M18a results review, A1–A16), 6 key themes.
+- **Capital-heavy tech, the user's focus:** the 2025 answer is *not* a new view. Buffett restates the capital-light ideal and calls big tech's future capital intensity "yet to be seen," keeping Apple apart. Recorded as a qualification of the 2017 "no equity capital at all" claim, not a reversal. New durable point: P&C capital can be held in capital-light businesses ("You can buy Apple and have it support that business").
+- Updated `concepts/great-good-gruesome.md` — new section "A tier is not permanent" tracing 2017→2025; back-filled the 2017 meeting as a source (it discussed the idea but was never linked).
+- Updated `entities/midamerican-energy.md` — 2025 section: implied value $87B→$48.8B as "a societal trend"; set return for set risk; "the big thing to do is quit"; the unsplit-PacifiCorp mistake.
+- Updated `entities/geico.md` — 2025 section: Combs-era catch-up, drift-and-recovery pattern, self-driving-car arithmetic. The list of three "sidetracked" episodes is marked as inference; Buffett doesn't name them.
+- Updated `people/greg-abel.md` — CEO designation, allocation order, management style.
+- Updated `concepts/liquidity-fortress.md` — "Patience and speed are one skill" ($335B; 1966 Rosner deal).
+- Updated `entities/apple.md` — capital-light in a capital-heavy sector; 1% buyback tax ≈ $1B/yr; Cook credit.
+- Updated `synthesis/reading-an-annual-report.md` (user-approved) — balance sheet first, over 8–10 years, in Pass 3. ⚠️ **Open inconsistency:** this is Buffett's only stated reading order and it contradicts the page's Pass 2 (earnings) before Pass 3 (balance sheet). Flagged inline; swapping the passes left for user review.
+- Transcript quality: a cleaned paraphrase with errors ("$50% of the $2 billion", "David Sol", "Mid-America"). Quoted only passages that read cleanly (user-approved).
+- Skipped (source page only): tariffs/import certificates, DOGE and the deficit, currency debasement (already covered), Haven/healthcare (2017 repeat), Japan (figures, no new lesson), stocks vs. real estate, PE in life insurance, fee-override businesses and cathedral/casino, coal question, life advice. Skipped entirely: Portillo's mix-up, Mongolia.
+- No new pages beyond the source page — every idea had an existing home.
+- Updated `index.md` (new source line; great-good-gruesome, midamerican-energy, greg-abel lines).
+
+## [2026-09-27] refactor | entities/amazon
+
+- Created `entities/amazon.md` (draft). Amazon appears substantively in 9 ingested sources (1999–2024) plus the un-ingested 2025 meeting; enough to earn a canonical-entity page as a case study in omission, not ownership.
+- Organized around four lessons: the miss and its real cause ("miracle" rule, 2017–18); high multiple ≠ abandoning value investing (2019); the 2001–02 euro bond trade at 57% of par (2007 letter); disruption and capital-light economics (1999–2019).
+- Verified the key quotes against `raw/`. The "miracle" quote is from 2018, the "too dumb" quote from 2017, and "really terrible" is Munger's (2012).
+- Haven and the 2024 candor remark kept as side notes: the lessons there are about healthcare and reporting, not Amazon.
+- Skipped: passing mentions (2011 rainforest, 2014 Kindle, 2023 Graham book rank, 2016 letter Long Bets). No new concept or person page; Bezos stays unlinked (a counterparty, not a shaping person).
+- Gaps noted, not fixed: `berkshire-2007-letter` and `berkshire-1999-meeting` source pages don't mention Amazon; no source page for the 2025 meeting.
+
+## [2026-08-30] query | how Buffett reads the annual report of a company he owns
+
+- Question asked: how would Buffett read the annual report of a company he invested in — capturable as a working guide for a value investor.
+- Created `synthesis/reading-an-annual-report.md` (draft). Filed because it combines ~15 concept pages into an operational procedure that existed nowhere in the wiki, and because it is the missing half of [earnings-call-mental-models](synthesis/earnings-call-mental-models.md): that page establishes the filings are where the facts live and stops there; this page says what to do with them.
+- Structure: a competence gate, then seven passes — (1) sort the business via great/good/gruesome + franchise/business, (2) rebuild earnings down the four-rung hierarchy to owner earnings, (3) survival test on the balance sheet, (4) a five-year capital-allocation ledger from the cash flow statement, (5) the proxy, (6) the CEO letter read last and only for character, (7) moat then price. Plus an ignore list, a limits section, and open questions.
+- **Two structural facts foregrounded ahead of any technique**, because they change the method more than any single test: he reads six to eight competitors' reports per industry, and he reads several years at once — almost every test is a cross-time comparison, not a number in one column ([berkshire-1996-meeting](sources/berkshire-1996-meeting.md)).
+- Sharpest single addition over the existing pages: the **three-year post-mortem test made mechanical** — pull the letter from three years ago, find the initiative management was excited about, search this year's letter for it; silence is the finding ([berkshire-2000-letter](sources/berkshire-2000-letter.md)).
+- **Flagged the seven-pass ordering as a construction, not a Buffett doctrine.** He never states a reading sequence; the ordering is derived from the models. Said so inline rather than implying provenance the sources don't support.
+- Deliberate overlap with the earnings-call page (add-back table, post-mortem test, the no-checklist admission) kept thin and cross-linked in both directions rather than duplicated: that page owns the character diagnostic, this one owns the procedure.
+- Skipped: no new concept pages. Every accounting, moat, capital-allocation and governance test already has a home; the synthesis cites rather than restates.
+- Updated `index.md` (Synthesis section).
+
 ## [2026-08-23] query | what Buffett & Munger look for when reading an earnings call
 
 - Question asked: what does Buffett look for in an earnings call, what questions would he seek answers to, and what are the Buffett/Munger mental models for reading one.

@@ -2,8 +2,8 @@
 type: concept
 status: draft
 created: 2026-06-14
-updated: 2026-06-24
-sources: [berkshire-2009-letter, berkshire-2010-letter, berkshire-2023-letter]
+updated: 2026-09-27
+sources: [berkshire-2009-letter, berkshire-2010-letter, berkshire-2023-letter, berkshire-2025-meeting]
 tags: [financial-strength, capital-allocation, risk-management, balance-sheet]
 related: [capital-allocation, inversion, float, volatility-as-opportunity, derivatives, leverage-discipline]
 ---
@@ -57,11 +57,18 @@ Permitted instrument: **U.S. Treasury bills only** — not commercial paper, not
 
 > Credit is like oxygen. When either is abundant, its presence goes unnoticed. When either is missing, that's all that is noticed. Even a short absence of credit can bring a company to its knees. ([berkshire-2010-letter](../sources/berkshire-2010-letter.md))
 
+## Patience and speed are one skill
+
+A large cash balance is not a forecast. At about $335B in 2025, Buffett said Berkshire would spend $100B on something it understood and wouldn't worry about losing money on, but would not force it: "If you told me that I had to invest $50 billion every year until we got down to $50 billion in cash, that would be the dumbest thing in the world." Opportunities arrive in bunches, not an even flow; the next one "could be next week, it could be 5 years off, but it won't be 50 years off" ([berkshire-2025-meeting](../sources/berkshire-2025-meeting.md)).
+
+The cash only pays off if the holder can act fast when the moment comes. The 1966 example: offered a retailer for $6M that held $2M of cash and $2M of property and earned $2M a year pre-tax, Buffett and Munger agreed on the spot. "You want to be patient in waiting to get the occasional call," and then "you have to be willing to say yes after 5 seconds." Abel added the condition that makes this safe: the reading is done in advance, while waiting. Patience without readiness is just idleness. See [volatility-as-opportunity](volatility-as-opportunity.md).
+
 ## How it's discussed in sources
 
 - [berkshire-2009-letter](../sources/berkshire-2009-letter.md) — coined the "supplier not supplicant" framing; $15.5B deployed during the 2008 crisis as the proof of concept; the "kindness of strangers" pledge and "sleep well" close
 - [berkshire-2010-letter](../sources/berkshire-2010-letter.md) — formalized the $10B minimum pledge, T-bills-only instrument rule, and no-bank-lines corollary; "credit is like oxygen" as the vivid failure-mode illustration
 - [berkshire-2023-letter](../sources/berkshire-2023-letter.md) — "Our Not-So-Secret Weapon": reaffirmed and deepened in the post-Munger era; added the 1914 four-month market closure to the crisis timeline; "Extreme fiscal conservatism is a corporate pledge"; "Berkshire is built to last"
+- [berkshire-2025-meeting](../sources/berkshire-2025-meeting.md) — ~$335B; forced deployment "the dumbest thing in the world"; patience paired with five-second decisions (the 1966 Rosner deal); Abel's fortress-balance-sheet pledge carried into the next CEO's tenure
 
 ## Related
 

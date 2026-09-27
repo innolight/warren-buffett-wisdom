@@ -5,7 +5,7 @@ created: 2026-08-23
 updated: 2026-08-23
 sources: [berkshire-1996-meeting, berkshire-1999-meeting, berkshire-2004-meeting, berkshire-2005-meeting, berkshire-2008-meeting, berkshire-2013-meeting, berkshire-2016-meeting, berkshire-2018-meeting, berkshire-1983-letter, berkshire-2000-letter, berkshire-2001-letter, berkshire-2015-letter, berkshire-2016-letter, berkshire-2018-letter]
 tags: [management, accounting, earnings, candor, incentives, due-diligence, reporting]
-related: [earnings-quality, gaap-distortion, owner-earnings, circle-of-competence, institutional-imperative, incentive-compensation, owner-orientation, corporate-governance, buffett-management-criteria, share-repurchases, model-risk]
+related: [reading-an-annual-report, earnings-quality, gaap-distortion, owner-earnings, circle-of-competence, institutional-imperative, incentive-compensation, owner-orientation, corporate-governance, buffett-management-criteria, share-repurchases, model-risk]
 ---
 
 # Reading an Earnings Call: The Buffett–Munger Mental Models
@@ -35,6 +35,8 @@ Every model below follows from that.
 ### 1. Read the documents first; the call is never the input
 
 Buffett's method is slow reading, not listening: "45 minutes or an hour on a report," and for six or eight companies in one industry, "six or eight hours, perhaps, and then their quarterlies" ([berkshire-1996-meeting](../sources/berkshire-1996-meeting.md)). Munger's caveat: "it takes a long time to read the annual report even if it's a comparatively simple business, because if you really are trying to understand it, it's not a bit easy." The alternative gave him nothing: "I don't think we've ever gotten an idea, you know, in 40 years from a Wall Street report."
+
+For the procedure that reading follows, see [reading-an-annual-report](reading-an-annual-report.md).
 
 **The rule:** value the business before the call, from its filings and its competitors' filings. Then the call can do only two things — change a number in your model, or change your confidence in the person quoting it. It is almost always the second. Know which one is happening.
 

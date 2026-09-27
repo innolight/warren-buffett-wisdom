@@ -2,8 +2,8 @@
 type: entity
 status: draft
 created: 2026-05-24
-updated: 2026-06-15
-sources: [berkshire-1977-letter, berkshire-1980-letter, berkshire-1981-letter, berkshire-1982-letter, berkshire-1983-letter, berkshire-1984-letter, berkshire-1985-letter, berkshire-1986-letter, berkshire-1988-letter, berkshire-1990-letter, berkshire-1995-letter, berkshire-1996-letter, berkshire-1997-letter, berkshire-1998-letter, berkshire-1999-letter, berkshire-2000-letter, berkshire-2004-letter, berkshire-2005-letter, berkshire-2006-letter, berkshire-2008-letter, berkshire-2009-letter, berkshire-2010-letter, berkshire-2011-letter, berkshire-2012-letter, berkshire-2013-letter, berkshire-2014-letter, berkshire-2015-letter, berkshire-2016-letter, berkshire-2018-letter]
+updated: 2026-09-27
+sources: [berkshire-1977-letter, berkshire-1980-letter, berkshire-1981-letter, berkshire-1982-letter, berkshire-1983-letter, berkshire-1984-letter, berkshire-1985-letter, berkshire-1986-letter, berkshire-1988-letter, berkshire-1990-letter, berkshire-1995-letter, berkshire-1996-letter, berkshire-1997-letter, berkshire-1998-letter, berkshire-1999-letter, berkshire-2000-letter, berkshire-2004-letter, berkshire-2005-letter, berkshire-2006-letter, berkshire-2008-letter, berkshire-2009-letter, berkshire-2010-letter, berkshire-2011-letter, berkshire-2012-letter, berkshire-2013-letter, berkshire-2014-letter, berkshire-2015-letter, berkshire-2016-letter, berkshire-2018-letter, berkshire-2025-meeting]
 tags: [insurance, auto-insurance, low-cost-operator, moat, marketable-equities, wholly-owned]
 related: [berkshire-hathaway, warren-buffett, moat, commodity-business-economics, jack-byrne, lou-simpson, lorimer-davidson, franchise-vs-business, tony-nicely]
 ---
@@ -176,6 +176,16 @@ On June 30, 2018, [tony-nicely](../people/tony-nicely.md) retired as CEO after m
 
 ([berkshire-2018-letter](../sources/berkshire-2018-letter.md))
 
+## 2025: Drift and recovery — the franchise survives if the owner fixes the basics
+
+After Nicely, GEICO fell behind on the two things that decide auto-insurance profits: matching the price to each driver's risk, and telematics (pricing from how people actually drive). Jain said GEICO had been "at the bottom of the list" on telematics. Under Todd Combs it caught up on both and cut the workforce from about 50,000 to 30,000, saving at least $2B a year. By 2025 it had run combined ratios in the 80s for seven straight quarters — the largest underwriting profit in personal auto. Jain: "I never thought I'd live to see the day." He still refused to call it "mission accomplished" ([berkshire-2025-meeting](../sources/berkshire-2025-meeting.md)).
+
+**The lesson is the pattern, not the numbers.** Buffett counts about three times GEICO has "gotten sidetracked" and come back by returning to basics. He doesn't list them; this page's history suggests the 1976 crisis, the post-Byrne diversification, and the recent pricing lag. The product is the same as in 1936, "just being more sophisticated about pricing it." A real cost moat survives a period of bad execution; a fad would not. The 1980 "franchise, not turnaround" reading held a second time.
+
+**The owner's arithmetic.** Berkshire paid $50M for half of GEICO in 1976. In 2025 GEICO provided $29B of float at no cost, plus roughly $1B of underwriting profit in a single quarter.
+
+**Think about the math, not the story.** On self-driving cars, Jain expects coverage to shift from driver error toward product liability; accidents fall but each repair costs more, so the net effect is open. Buffett's two figures: since 1951 the average policy rose from about $40 to as much as $2,000, while deaths fell from about six to just over one per 100 million miles. Cars got far safer and insurance still grew fiftyfold. Safer cars haven't shrunk the business so far, and people "don't actually think about what really happens to the math of the business."
+
 ## Sources discussing this entity
 
 - [berkshire-1977-letter](../sources/berkshire-1977-letter.md) — convertible preferred + common position established during crisis; largest equity holding by combined market value
@@ -207,6 +217,7 @@ On June 30, 2018, [tony-nicely](../people/tony-nicely.md) retired as CEO after m
 - [berkshire-2015-letter](../sources/berkshire-2015-letter.md) — market share 11.4%; Tony Nicely 54 years; float $15,148M; underwriting profit $460M (sharp drop from 2014, reflecting growth costs); underwriting expense ratio 14.7%; 34,000 employees / 14 million policyholders; clearest articulation of the three-stage insurance disruption (Mecherle/State Farm → USAA → GEICO Goodwins); $22.6B premium volume vs. $238,000 in 1937; annual repricing as hedge against any cost trend
 - [berkshire-2016-letter](../sources/berkshire-2016-letter.md) — market share ~12% (from 2.5% in 1995); employment 8,575→36,085; $8M/3 hours vs. $8M/year in 1951 (65-year compounding made concrete); counter-cycle growth acceleration in H2 as competitors retreated; Tony Nicely 55 years / CEO since 1993; Munger's "soundness" observation on 160 vs. 180 IQ
 - [berkshire-2018-letter](../sources/berkshire-2018-letter.md) — Tony Nicely retirement; Bill Roberts succession; cumulative 1995–2018 stats
+- [berkshire-2025-meeting](../sources/berkshire-2025-meeting.md) — Combs-era catch-up on rate-to-risk and telematics; staff ~50K→30K (≥$2B/yr saved); combined ratio in the 80s for seven quarters; $29B float on a $50M 1976 stake; about three "sidetracked" episodes; self-driving cars and the $40→$2,000 policy against a sixfold fall in road deaths
 
 ## 2012: 9.7% market share and the Hurricane Sandy test
 

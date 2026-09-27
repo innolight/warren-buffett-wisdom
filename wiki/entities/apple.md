@@ -2,10 +2,10 @@
 type: entity
 status: draft
 created: 2026-06-15
-updated: 2026-06-16
-sources: [berkshire-2020-letter, berkshire-2021-letter]
+updated: 2026-09-27
+sources: [berkshire-2020-letter, berkshire-2021-letter, berkshire-2025-meeting]
 tags: [technology, consumer-products, equity-investment, repurchases, moat]
-related: [share-repurchases, passive-ownership-advantage, look-through-earnings, berkshire-hathaway, berkshire-2020-letter]
+related: [share-repurchases, passive-ownership-advantage, look-through-earnings, berkshire-hathaway, berkshire-2020-letter, great-good-gruesome]
 ---
 
 # Apple Inc.
@@ -40,6 +40,14 @@ This is the franchise framework — see [franchise-vs-business](../concepts/fran
 
 The Apple investment therefore marks a meaningful expansion in Berkshire's public thinking: that the consumer-franchise lens applies to technology products wherever the moat is the ecosystem rather than the technology itself.
 
+### A capital-light business in a capital-heavy sector
+
+By 2025 the other tech giants were spending heavily on AI, and Buffett said it was "yet to be seen" whether they would stay capital-light. He kept Apple apart: it "has not really needed any capital over the years" and has used its cash to shrink its share count sharply ([berkshire-2025-meeting](../sources/berkshire-2025-meeting.md)). That is why Apple fits the "great" tier of [great-good-gruesome](../concepts/great-good-gruesome.md), and why it suits being held with insurance capital: "You can buy Apple and have it support that business."
+
+The same meeting put a cost on the buyback engine. The 1% federal excise tax on repurchases costs Apple about $1B a year on roughly $100B of buybacks, and Buffett warned that some want the rate raised sharply. The higher that tax, the weaker the repurchase-compounding described above. See [share-repurchases](../concepts/share-repurchases.md).
+
+Buffett also credited management directly: "Tim Cook has made Berkshire a lot more money than I've ever made Berkshire Hathaway." Jobs built Apple; Cook developed it, and Jobs chose him.
+
 ## Investment summary
 
 | Item | Detail |
@@ -66,6 +74,7 @@ The Apple investment therefore marks a meaningful expansion in Berkshire's publi
 
 - [berkshire-2020-letter](../sources/berkshire-2020-letter.md) — the primary and most detailed treatment: Apple named as one of Berkshire's "Big Four" jewels; the full worked case for share-repurchase compounding across two levels (Apple and Berkshire simultaneously); investment figures as of yearend 2020
 - [berkshire-2021-letter](../sources/berkshire-2021-letter.md) — Apple named "runner-up Giant" by yearend market value; 2021 figures: 907,559,761 shares at 5.55% ownership (up from 5.39%), cost basis $31,089M unchanged, market value $161,155M; the clearest look-through-earnings illustration in the series: GAAP records $785M in dividends while Berkshire's actual share of Apple's earnings was $5.6B; "each 0.1% of Apple's 2021 earnings amounted to $100 million"; Tim Cook singled out as a "brilliant CEO" who treats Apple product users as his first constituency
+- [berkshire-2025-meeting](../sources/berkshire-2025-meeting.md) — Apple kept apart from AI-era capital spending as still needing almost no capital; P&C capital can hold it; 1% buyback tax ≈ $1B/yr; Cook credited with making Berkshire more than Buffett has
 
 ## Related
 
